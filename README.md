@@ -17,6 +17,7 @@
 | [제비뽑기](tools/lots.html) | 2~24장, A·B·C 기본 이름, 직접 선택 또는 무작위 선택, 뒤집기 효과 |
 | [멀티카운터](tools/counters.html) | 항목별 수량, 합계, 실행 취소와 자동 저장 |
 | [투표판](tools/vote.html) | 한 기기에서 득표수·득표율 집계, 실행 취소와 자동 저장 |
+| [라이브 배경화면 작업대](tools/live-wallpaper.html) | 영상 구간 편집, iPhone Duo 내외부 화면 비교, 화면별 무음 영상·사진 저장 |
 | [공간 배치 스튜디오](space-studio/index.html) | 전체 보기·너비 맞춤, 위치와 크기 수치 편집, 5cm 정렬과 백업·복원 |
 | [모스부호 학습기](tools/morse.html) | 영문·숫자 해독, 청음, 송신 연습, 오답 복습과 양방향 변환 |
 
